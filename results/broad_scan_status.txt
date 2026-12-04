@@ -1,14 +1,8 @@
-BROAD SWEEP 2026-12-03 03:41 UTC | source kucoin | last closed 1h bar 2026-12-03 02:00:00+00:00
-scanned 123 pairs (0 fetch errors) | fired 1 | near-trigger 7
+BROAD SWEEP 2026-12-04 05:06 UTC | source kucoin | last closed 1h bar 2026-12-04 04:00:00+00:00
+scanned 139 pairs (0 fetch errors) | fired 0 | near-trigger 2
 
-FIRED SIGNALS:
-  FIRED LONG  QQQON/USDT     @ 664.57 score 3.04  <-- NOT in live_scan
+FIRED SIGNALS: none
 
 NEAR-TRIGGER WATCHLIST (sorted by distance to level; <-- = candidate to add):
-  LONG  XPR/USDT       px 0.001801     0.06% above sup | RSI46 ADX22 slope+3.74%   <-- NOT in live_scan
-  SHORT TEA/USDT       px 3.166e-05    0.16% under res | RSI53 ADX28 slope-0.84%   <-- NOT in live_scan
-  LONG  SPYON/USDT     px 737.44       0.16% above sup | RSI44 ADX20 slope+0.63%   <-- NOT in live_scan
-  LONG  BNB/USDT       px 561.674      0.78% above sup | RSI46 ADX16 slope+0.54%
-  SHORT ADI/USDT       px 7.0014       0.91% under res | RSI42 ADX25 slope-0.87%   <-- NOT in live_scan
-  SHORT MSFTON/USDT    px 474.11       1.18% under res | RSI41 ADX35 slope-1.33%   <-- NOT in live_scan
-  SHORT TRX/USDT       px 0.2909       1.44% under res | RSI44 ADX20 slope-1.45%
+  SHORT ADI/USDT       px 7.0111       0.67% under res | RSI50 ADX22 slope-0.88%   <-- NOT in live_scan
+  LONG  MUON/USDT      px 736.27       1.00% above sup | RSI44 ADX28 slope+4.06%   <-- NOT in live_scan
