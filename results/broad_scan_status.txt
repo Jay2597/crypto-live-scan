@@ -1,11 +1,18 @@
-BROAD SWEEP 2026-12-05 13:11 UTC | source kucoin | last closed 1h bar 2026-12-05 12:00:00+00:00
-scanned 150 pairs (0 fetch errors) | fired 0 | near-trigger 5
+BROAD SWEEP 2026-12-06 13:15 UTC | source kucoin | last closed 1h bar 2026-12-06 12:00:00+00:00
+scanned 113 pairs (0 fetch errors) | fired 1 | near-trigger 11
 
-FIRED SIGNALS: none
+FIRED SIGNALS:
+  FIRED LONG  XAUT/USDT      @ 3756.69 score 5.17  <-- NOT in live_scan
 
 NEAR-TRIGGER WATCHLIST (sorted by distance to level; <-- = candidate to add):
-  SHORT YOM/USDT       px 0.00751      0.13% under res | RSI50 ADX35 slope-5.98%   <-- NOT in live_scan
-  LONG  XAUT/USDT      px 3748.09      0.42% above sup | RSI56 ADX23 slope+0.97%   <-- NOT in live_scan
-  LONG  PAXG/USDT      px 3748.99      0.57% above sup | RSI55 ADX24 slope+0.98%   <-- NOT in live_scan
-  SHORT KII/USDT       px 0.07964      0.64% under res | RSI55 ADX21 slope-2.04%   <-- NOT in live_scan
-  SHORT AAPLX/USDT     px 347.32       0.97% under res | RSI45 ADX15 slope-0.82%   <-- NOT in live_scan
+  LONG  PAXG/USDT      px 3759.34      0.25% above sup | RSI59 ADX27 slope+1.13%   <-- NOT in live_scan
+  SHORT XPR/USDT       px 0.0015527    0.47% under res | RSI56 ADX44 slope-3.60%   <-- NOT in live_scan
+  SHORT YOM/USDT       px 0.0075       0.53% under res | RSI52 ADX25 slope-5.07%   <-- NOT in live_scan
+  SHORT KII/USDT       px 0.08155      0.55% under res | RSI59 ADX29 slope-1.49%   <-- NOT in live_scan
+  SHORT NVDAON/USDT    px 135.57       0.60% under res | RSI57 ADX25 slope-4.13%   <-- NOT in live_scan
+  SHORT NIGHT/USDT     px 0.04531      0.75% under res | RSI60 ADX27 slope-3.77%   <-- NOT in live_scan
+  SHORT NVDAX/USDT     px 135.33       0.87% under res | RSI57 ADX35 slope-4.09%   <-- NOT in live_scan
+  SHORT LTC/USDT       px 33.74        1.10% under res | RSI56 ADX25 slope-7.64%
+  SHORT KONET/USDT     px 0.00636      1.10% under res | RSI55 ADX38 slope-0.99%   <-- NOT in live_scan
+  SHORT WIF/USDT       px 0.1244       1.21% under res | RSI59 ADX18 slope-4.33%   <-- NOT in live_scan
+  SHORT LINK/USDT      px 7.5714       1.41% under res | RSI58 ADX23 slope-6.19%
