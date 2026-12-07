@@ -1,18 +1,12 @@
-BROAD SWEEP 2026-12-06 13:15 UTC | source kucoin | last closed 1h bar 2026-12-06 12:00:00+00:00
-scanned 113 pairs (0 fetch errors) | fired 1 | near-trigger 11
+BROAD SWEEP 2026-12-07 15:01 UTC | source kucoin | last closed 1h bar 2026-12-07 14:00:00+00:00
+scanned 119 pairs (0 fetch errors) | fired 1 | near-trigger 5
 
 FIRED SIGNALS:
-  FIRED LONG  XAUT/USDT      @ 3756.69 score 5.17  <-- NOT in live_scan
+  FIRED SHORT YOM/USDT       @ 0.00751 score 5.25  <-- NOT in live_scan
 
 NEAR-TRIGGER WATCHLIST (sorted by distance to level; <-- = candidate to add):
-  LONG  PAXG/USDT      px 3759.34      0.25% above sup | RSI59 ADX27 slope+1.13%   <-- NOT in live_scan
-  SHORT XPR/USDT       px 0.0015527    0.47% under res | RSI56 ADX44 slope-3.60%   <-- NOT in live_scan
-  SHORT YOM/USDT       px 0.0075       0.53% under res | RSI52 ADX25 slope-5.07%   <-- NOT in live_scan
-  SHORT KII/USDT       px 0.08155      0.55% under res | RSI59 ADX29 slope-1.49%   <-- NOT in live_scan
-  SHORT NVDAON/USDT    px 135.57       0.60% under res | RSI57 ADX25 slope-4.13%   <-- NOT in live_scan
-  SHORT NIGHT/USDT     px 0.04531      0.75% under res | RSI60 ADX27 slope-3.77%   <-- NOT in live_scan
-  SHORT NVDAX/USDT     px 135.33       0.87% under res | RSI57 ADX35 slope-4.09%   <-- NOT in live_scan
-  SHORT LTC/USDT       px 33.74        1.10% under res | RSI56 ADX25 slope-7.64%
-  SHORT KONET/USDT     px 0.00636      1.10% under res | RSI55 ADX38 slope-0.99%   <-- NOT in live_scan
-  SHORT WIF/USDT       px 0.1244       1.21% under res | RSI59 ADX18 slope-4.33%   <-- NOT in live_scan
-  SHORT LINK/USDT      px 7.5714       1.41% under res | RSI58 ADX23 slope-6.19%
+  LONG  WELL/USDT      px 0.001864     0.59% above sup | RSI48 ADX50 slope+18.75%   <-- NOT in live_scan
+  SHORT XPL/USDT       px 0.02471      0.61% under res | RSI53 ADX16 slope-17.28%   <-- NOT in live_scan
+  SHORT TEA/USDT       px 2.992e-05    0.80% under res | RSI52 ADX28 slope-2.39%   <-- NOT in live_scan
+  LONG  XAUT/USDT      px 3756         0.86% above sup | RSI54 ADX24 slope+0.90%   <-- NOT in live_scan
+  LONG  PAXG/USDT      px 3758.11      0.92% above sup | RSI54 ADX25 slope+0.92%   <-- NOT in live_scan
