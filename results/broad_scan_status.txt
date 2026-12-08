@@ -1,12 +1,16 @@
-BROAD SWEEP 2026-12-07 15:01 UTC | source kucoin | last closed 1h bar 2026-12-07 14:00:00+00:00
-scanned 119 pairs (0 fetch errors) | fired 1 | near-trigger 5
+BROAD SWEEP 2026-12-08 15:23 UTC | source kucoin | last closed 1h bar 2026-12-08 13:00:00+00:00
+scanned 118 pairs (0 fetch errors) | fired 0 | near-trigger 10
 
-FIRED SIGNALS:
-  FIRED SHORT YOM/USDT       @ 0.00751 score 5.25  <-- NOT in live_scan
+FIRED SIGNALS: none
 
 NEAR-TRIGGER WATCHLIST (sorted by distance to level; <-- = candidate to add):
-  LONG  WELL/USDT      px 0.001864     0.59% above sup | RSI48 ADX50 slope+18.75%   <-- NOT in live_scan
-  SHORT XPL/USDT       px 0.02471      0.61% under res | RSI53 ADX16 slope-17.28%   <-- NOT in live_scan
-  SHORT TEA/USDT       px 2.992e-05    0.80% under res | RSI52 ADX28 slope-2.39%   <-- NOT in live_scan
-  LONG  XAUT/USDT      px 3756         0.86% above sup | RSI54 ADX24 slope+0.90%   <-- NOT in live_scan
-  LONG  PAXG/USDT      px 3758.11      0.92% above sup | RSI54 ADX25 slope+0.92%   <-- NOT in live_scan
+  SHORT YOM/USDT       px 0.00751      0.27% under res | RSI57 ADX25 slope-3.30%   <-- NOT in live_scan
+  LONG  PONS/USDT      px 0.1078       0.37% above sup | RSI50 ADX36 slope+1.53%   <-- NOT in live_scan
+  SHORT KII/USDT       px 0.08029      0.54% under res | RSI43 ADX22 slope-0.56%   <-- NOT in live_scan
+  LONG  XLM/USDT       px 0.1223       0.57% above sup | RSI49 ADX35 slope+1.41%   <-- NOT in live_scan
+  LONG  PAXG/USDT      px 3768.57      0.90% above sup | RSI57 ADX18 slope+0.71%   <-- NOT in live_scan
+  LONG  XAUT/USDT      px 3767.23      0.90% above sup | RSI56 ADX16 slope+0.71%   <-- NOT in live_scan
+  SHORT SPCXX/USDT     px 131.38       0.90% under res | RSI56 ADX15 slope-0.90%   <-- NOT in live_scan
+  LONG  TRUTH/USDT     px 0.014904     1.34% above sup | RSI49 ADX24 slope+0.80%   <-- NOT in live_scan
+  LONG  BLESS/USDT     px 0.01605      1.37% above sup | RSI42 ADX29 slope+7.48%   <-- NOT in live_scan
+  SHORT DNA/USDT       px 0.14661      1.38% under res | RSI56 ADX25 slope-1.34%   <-- NOT in live_scan
