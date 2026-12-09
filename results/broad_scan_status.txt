@@ -1,16 +1,14 @@
-BROAD SWEEP 2026-12-08 15:23 UTC | source kucoin | last closed 1h bar 2026-12-08 13:00:00+00:00
-scanned 118 pairs (0 fetch errors) | fired 0 | near-trigger 10
+BROAD SWEEP 2026-12-09 17:48 UTC | source kucoin | last closed 1h bar 2026-12-09 16:00:00+00:00
+scanned 112 pairs (0 fetch errors) | fired 0 | near-trigger 8
 
 FIRED SIGNALS: none
 
 NEAR-TRIGGER WATCHLIST (sorted by distance to level; <-- = candidate to add):
-  SHORT YOM/USDT       px 0.00751      0.27% under res | RSI57 ADX25 slope-3.30%   <-- NOT in live_scan
-  LONG  PONS/USDT      px 0.1078       0.37% above sup | RSI50 ADX36 slope+1.53%   <-- NOT in live_scan
-  SHORT KII/USDT       px 0.08029      0.54% under res | RSI43 ADX22 slope-0.56%   <-- NOT in live_scan
-  LONG  XLM/USDT       px 0.1223       0.57% above sup | RSI49 ADX35 slope+1.41%   <-- NOT in live_scan
-  LONG  PAXG/USDT      px 3768.57      0.90% above sup | RSI57 ADX18 slope+0.71%   <-- NOT in live_scan
-  LONG  XAUT/USDT      px 3767.23      0.90% above sup | RSI56 ADX16 slope+0.71%   <-- NOT in live_scan
-  SHORT SPCXX/USDT     px 131.38       0.90% under res | RSI56 ADX15 slope-0.90%   <-- NOT in live_scan
-  LONG  TRUTH/USDT     px 0.014904     1.34% above sup | RSI49 ADX24 slope+0.80%   <-- NOT in live_scan
-  LONG  BLESS/USDT     px 0.01605      1.37% above sup | RSI42 ADX29 slope+7.48%   <-- NOT in live_scan
-  SHORT DNA/USDT       px 0.14661      1.38% under res | RSI56 ADX25 slope-1.34%   <-- NOT in live_scan
+  SHORT KII/USDT       px 0.07979      0.55% under res | RSI48 ADX17 slope-0.91%   <-- NOT in live_scan
+  SHORT KONET/USDT     px 0.00594      1.18% under res | RSI50 ADX42 slope-2.68%   <-- NOT in live_scan
+  LONG  CT/USDT        px 0.1435       1.18% above sup | RSI41 ADX21 slope+3.07%   <-- NOT in live_scan
+  SHORT KCS/USDT       px 4.692        1.19% under res | RSI58 ADX16 slope-3.85%   <-- NOT in live_scan
+  LONG  PAXG/USDT      px 3764.3       1.26% above sup | RSI55 ADX16 slope+0.54%   <-- NOT in live_scan
+  SHORT XPR/USDT       px 0.0015285    1.30% under res | RSI56 ADX35 slope-2.99%   <-- NOT in live_scan
+  LONG  XAUT/USDT      px 3770.35      1.35% above sup | RSI57 ADX17 slope+0.56%   <-- NOT in live_scan
+  LONG  PEPE/USDT      px 3.663e-06    1.47% above sup | RSI48 ADX26 slope+4.01%   <-- NOT in live_scan
