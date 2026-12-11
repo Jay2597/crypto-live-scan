@@ -1,11 +1,17 @@
-BROAD SWEEP 2026-12-10 19:29 UTC | source kucoin | last closed 1h bar 2026-12-10 18:00:00+00:00
-scanned 110 pairs (0 fetch errors) | fired 0 | near-trigger 5
+BROAD SWEEP 2026-12-11 20:42 UTC | source kucoin | last closed 1h bar 2026-12-11 19:00:00+00:00
+scanned 114 pairs (0 fetch errors) | fired 0 | near-trigger 11
 
 FIRED SIGNALS: none
 
 NEAR-TRIGGER WATCHLIST (sorted by distance to level; <-- = candidate to add):
-  SHORT GAIB/USDT      px 0.011283     0.43% under res | RSI47 ADX27 slope-4.37%   <-- NOT in live_scan
-  SHORT DEBIT/USDT     px 0.4152       0.63% under res | RSI57 ADX62 slope-2.06%   <-- NOT in live_scan
-  SHORT TRX/USDT       px 0.2701       0.67% under res | RSI44 ADX22 slope-0.65%
-  LONG  VVV/USDT       px 24.467       1.16% above sup | RSI43 ADX26 slope+0.85%   <-- NOT in live_scan
-  SHORT DGAI/USDT      px 0.76705      1.36% under res | RSI57 ADX28 slope-3.19%   <-- NOT in live_scan
+  SHORT NVDAX/USDT     px 128.42       0.51% under res | RSI58 ADX34 slope-2.71%   <-- NOT in live_scan
+  SHORT BNB/USDT       px 443.298      0.58% under res | RSI51 ADX26 slope-2.64%
+  SHORT SHIB/USDT      px 3.232e-06    0.90% under res | RSI49 ADX20 slope-0.91%   <-- NOT in live_scan
+  SHORT KII/USDT       px 0.07988      1.11% under res | RSI59 ADX34 slope-0.68%   <-- NOT in live_scan
+  SHORT KONET/USDT     px 0.00607      1.15% under res | RSI59 ADX48 slope-1.28%   <-- NOT in live_scan
+  SHORT GOOGLON/USDT   px 268          1.16% under res | RSI43 ADX17 slope-1.63%   <-- NOT in live_scan
+  SHORT TSLAX/USDT     px 350.4        1.30% under res | RSI57 ADX22 slope-4.13%   <-- NOT in live_scan
+  SHORT DOGE/USDT      px 0.04706      1.38% under res | RSI47 ADX30 slope-2.44%
+  SHORT ADA/USDT       px 0.1248       1.44% under res | RSI46 ADX27 slope-1.71%
+  SHORT HBAR/USDT      px 0.04651      1.48% under res | RSI45 ADX19 slope-1.48%   <-- NOT in live_scan
+  SHORT CHIP/USDT      px 0.019454     1.49% under res | RSI55 ADX19 slope-4.51%   <-- NOT in live_scan
