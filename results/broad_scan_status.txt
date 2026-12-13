@@ -1,20 +1,17 @@
-BROAD SWEEP 2026-12-12 19:29 UTC | source kucoin | last closed 1h bar 2026-12-12 18:00:00+00:00
-scanned 90 pairs (0 fetch errors) | fired 2 | near-trigger 12
+BROAD SWEEP 2026-12-13 18:58 UTC | source kucoin | last closed 1h bar 2026-12-13 17:00:00+00:00
+scanned 83 pairs (0 fetch errors) | fired 1 | near-trigger 10
 
 FIRED SIGNALS:
-  FIRED SHORT QQQX/USDT      @ 644.81 score 2.79  <-- NOT in live_scan
-  FIRED SHORT KII/USDT       @ 0.0797 score 2.87  <-- NOT in live_scan
+  FIRED SHORT SPYX/USDT      @ 710.39 score 2.87  <-- NOT in live_scan
 
 NEAR-TRIGGER WATCHLIST (sorted by distance to level; <-- = candidate to add):
-  SHORT GOOGLON/USDT   px 271.52       0.34% under res | RSI53 ADX18 slope-2.00%   <-- NOT in live_scan
-  SHORT SPYX/USDT      px 710.33       0.35% under res | RSI55 ADX27 slope-0.99%   <-- NOT in live_scan
-  SHORT GOOGLX/USDT    px 271.23       0.48% under res | RSI50 ADX17 slope-2.25%   <-- NOT in live_scan
-  SHORT TSLAX/USDT     px 351.34       0.52% under res | RSI53 ADX29 slope-3.36%   <-- NOT in live_scan
-  LONG  XLM/USDT       px 0.1225       0.65% above sup | RSI48 ADX26 slope+0.51%   <-- NOT in live_scan
-  SHORT AAPLX/USDT     px 341.52       0.95% under res | RSI47 ADX49 slope-1.01%   <-- NOT in live_scan
-  SHORT BNB/USDT       px 449.002      1.03% under res | RSI53 ADX20 slope-2.13%
-  SHORT XRP/USDT       px 0.77887      1.16% under res | RSI46 ADX23 slope-1.80%
-  SHORT DOGE/USDT      px 0.04755      1.26% under res | RSI48 ADX19 slope-2.30%
-  SHORT BTC/USDT       px 47673.1      1.28% under res | RSI53 ADX27 slope-2.07%
-  SHORT HOODX/USDT     px 68.45        1.34% under res | RSI52 ADX17 slope-1.11%   <-- NOT in live_scan
-  SHORT ETH/USDT       px 1458.72      1.39% under res | RSI49 ADX20 slope-1.00%
+  SHORT SWARM/USDT     px 0.10095      0.36% under res | RSI50 ADX47 slope-3.85%   <-- NOT in live_scan
+  LONG  MUX/USDT       px 770.35       0.44% above sup | RSI55 ADX53 slope+3.40%   <-- NOT in live_scan
+  SHORT TEA/USDT       px 2.556e-05    0.90% under res | RSI52 ADX21 slope-2.61%   <-- NOT in live_scan
+  SHORT SEI/USDT       px 0.02994      0.90% under res | RSI59 ADX16 slope-2.39%   <-- NOT in live_scan
+  LONG  CT/USDT        px 0.1431       0.98% above sup | RSI42 ADX23 slope+1.42%   <-- NOT in live_scan
+  LONG  LTC/USDT       px 39.84        1.03% above sup | RSI51 ADX23 slope+3.13%
+  LONG  XLM/USDT       px 0.1237       1.05% above sup | RSI48 ADX23 slope+1.18%   <-- NOT in live_scan
+  LONG  TAG/USDT       px 0.0007887    1.08% above sup | RSI48 ADX23 slope+12.40%   <-- NOT in live_scan
+  LONG  SONIC/USDT     px 0.01726      1.39% above sup | RSI50 ADX26 slope+3.68%   <-- NOT in live_scan
+  SHORT ALGO/USDT      px 0.0935       1.50% under res | RSI48 ADX22 slope-1.45%   <-- NOT in live_scan
