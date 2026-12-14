@@ -1,17 +1,10 @@
-BROAD SWEEP 2026-12-13 18:58 UTC | source kucoin | last closed 1h bar 2026-12-13 17:00:00+00:00
-scanned 83 pairs (0 fetch errors) | fired 1 | near-trigger 10
+BROAD SWEEP 2026-12-14 20:41 UTC | source kucoin | last closed 1h bar 2026-12-14 19:00:00+00:00
+scanned 106 pairs (0 fetch errors) | fired 0 | near-trigger 4
 
-FIRED SIGNALS:
-  FIRED SHORT SPYX/USDT      @ 710.39 score 2.87  <-- NOT in live_scan
+FIRED SIGNALS: none
 
 NEAR-TRIGGER WATCHLIST (sorted by distance to level; <-- = candidate to add):
-  SHORT SWARM/USDT     px 0.10095      0.36% under res | RSI50 ADX47 slope-3.85%   <-- NOT in live_scan
-  LONG  MUX/USDT       px 770.35       0.44% above sup | RSI55 ADX53 slope+3.40%   <-- NOT in live_scan
-  SHORT TEA/USDT       px 2.556e-05    0.90% under res | RSI52 ADX21 slope-2.61%   <-- NOT in live_scan
-  SHORT SEI/USDT       px 0.02994      0.90% under res | RSI59 ADX16 slope-2.39%   <-- NOT in live_scan
-  LONG  CT/USDT        px 0.1431       0.98% above sup | RSI42 ADX23 slope+1.42%   <-- NOT in live_scan
-  LONG  LTC/USDT       px 39.84        1.03% above sup | RSI51 ADX23 slope+3.13%
-  LONG  XLM/USDT       px 0.1237       1.05% above sup | RSI48 ADX23 slope+1.18%   <-- NOT in live_scan
-  LONG  TAG/USDT       px 0.0007887    1.08% above sup | RSI48 ADX23 slope+12.40%   <-- NOT in live_scan
-  LONG  SONIC/USDT     px 0.01726      1.39% above sup | RSI50 ADX26 slope+3.68%   <-- NOT in live_scan
-  SHORT ALGO/USDT      px 0.0935       1.50% under res | RSI48 ADX22 slope-1.45%   <-- NOT in live_scan
+  LONG  DGAI/USDT      px 0.83256      0.94% above sup | RSI41 ADX21 slope+2.98%   <-- NOT in live_scan
+  SHORT TEA/USDT       px 2.538e-05    0.99% under res | RSI42 ADX21 slope-1.92%   <-- NOT in live_scan
+  LONG  ENA/USDT       px 0.1008       0.99% above sup | RSI43 ADX24 slope+1.44%   <-- NOT in live_scan
+  SHORT GAIB/USDT      px 0.009997     1.02% under res | RSI53 ADX22 slope-5.88%   <-- NOT in live_scan
