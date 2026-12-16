@@ -1,9 +1,12 @@
-BROAD SWEEP 2026-12-16 00:13 UTC | source kucoin | last closed 1h bar 2026-12-15 23:00:00+00:00
-scanned 106 pairs (0 fetch errors) | fired 0 | near-trigger 3
+BROAD SWEEP 2026-12-16 15:16 UTC | source kucoin | last closed 1h bar 2026-12-16 14:00:00+00:00
+scanned 68 pairs (0 fetch errors) | fired 0 | near-trigger 6
 
 FIRED SIGNALS: none
 
 NEAR-TRIGGER WATCHLIST (sorted by distance to level; <-- = candidate to add):
-  LONG  GNOT/USDT      px 0.0422       0.59% above sup | RSI43 ADX57 slope+2.12%   <-- NOT in live_scan
-  LONG  TRX/USDT       px 0.2791       0.93% above sup | RSI52 ADX37 slope+0.83%
-  SHORT ASTER/USDT     px 0.3938       1.24% under res | RSI59 ADX25 slope-1.28%   <-- NOT in live_scan
+  SHORT NVDAON/USDT    px 122.35       0.41% under res | RSI57 ADX26 slope-2.70%   <-- NOT in live_scan
+  LONG  TRX/USDT       px 0.2802       0.50% above sup | RSI48 ADX30 slope+0.91%
+  LONG  HYPE/USDT      px 61.681       0.58% above sup | RSI43 ADX20 slope+0.78%   <-- NOT in live_scan
+  SHORT XDC/USDT       px 0.02391      1.00% under res | RSI54 ADX20 slope-0.61%   <-- NOT in live_scan
+  LONG  PONS/USDT      px 0.1383       1.30% above sup | RSI43 ADX23 slope+4.30%   <-- NOT in live_scan
+  SHORT XPR/USDT       px 0.001304     1.37% under res | RSI51 ADX60 slope-3.57%   <-- NOT in live_scan
