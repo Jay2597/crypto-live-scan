@@ -1,10 +1,9 @@
-BROAD SWEEP 2026-12-14 20:41 UTC | source kucoin | last closed 1h bar 2026-12-14 19:00:00+00:00
-scanned 106 pairs (0 fetch errors) | fired 0 | near-trigger 4
+BROAD SWEEP 2026-12-16 00:13 UTC | source kucoin | last closed 1h bar 2026-12-15 23:00:00+00:00
+scanned 106 pairs (0 fetch errors) | fired 0 | near-trigger 3
 
 FIRED SIGNALS: none
 
 NEAR-TRIGGER WATCHLIST (sorted by distance to level; <-- = candidate to add):
-  LONG  DGAI/USDT      px 0.83256      0.94% above sup | RSI41 ADX21 slope+2.98%   <-- NOT in live_scan
-  SHORT TEA/USDT       px 2.538e-05    0.99% under res | RSI42 ADX21 slope-1.92%   <-- NOT in live_scan
-  LONG  ENA/USDT       px 0.1008       0.99% above sup | RSI43 ADX24 slope+1.44%   <-- NOT in live_scan
-  SHORT GAIB/USDT      px 0.009997     1.02% under res | RSI53 ADX22 slope-5.88%   <-- NOT in live_scan
+  LONG  GNOT/USDT      px 0.0422       0.59% above sup | RSI43 ADX57 slope+2.12%   <-- NOT in live_scan
+  LONG  TRX/USDT       px 0.2791       0.93% above sup | RSI52 ADX37 slope+0.83%
+  SHORT ASTER/USDT     px 0.3938       1.24% under res | RSI59 ADX25 slope-1.28%   <-- NOT in live_scan
