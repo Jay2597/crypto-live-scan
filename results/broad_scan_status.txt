@@ -1,12 +1,12 @@
-BROAD SWEEP 2026-12-16 15:16 UTC | source kucoin | last closed 1h bar 2026-12-16 14:00:00+00:00
-scanned 68 pairs (0 fetch errors) | fired 0 | near-trigger 6
+BROAD SWEEP 2026-12-17 10:53 UTC | source kucoin | last closed 1h bar 2026-12-17 09:00:00+00:00
+scanned 76 pairs (0 fetch errors) | fired 0 | near-trigger 6
 
 FIRED SIGNALS: none
 
 NEAR-TRIGGER WATCHLIST (sorted by distance to level; <-- = candidate to add):
-  SHORT NVDAON/USDT    px 122.35       0.41% under res | RSI57 ADX26 slope-2.70%   <-- NOT in live_scan
-  LONG  TRX/USDT       px 0.2802       0.50% above sup | RSI48 ADX30 slope+0.91%
-  LONG  HYPE/USDT      px 61.681       0.58% above sup | RSI43 ADX20 slope+0.78%   <-- NOT in live_scan
-  SHORT XDC/USDT       px 0.02391      1.00% under res | RSI54 ADX20 slope-0.61%   <-- NOT in live_scan
-  LONG  PONS/USDT      px 0.1383       1.30% above sup | RSI43 ADX23 slope+4.30%   <-- NOT in live_scan
-  SHORT XPR/USDT       px 0.001304     1.37% under res | RSI51 ADX60 slope-3.57%   <-- NOT in live_scan
+  LONG  TRX/USDT       px 0.279        0.14% above sup | RSI44 ADX18 slope+0.86%
+  SHORT AAPLX/USDT     px 329.92       0.28% under res | RSI53 ADX17 slope-1.58%   <-- NOT in live_scan
+  SHORT NEAR/USDT      px 2.3081       0.52% under res | RSI60 ADX21 slope-5.27%
+  SHORT BTC/USDT       px 44964.9      0.84% under res | RSI57 ADX26 slope-2.81%
+  SHORT BNB/USDT       px 432.133      1.11% under res | RSI53 ADX22 slope-2.01%
+  LONG  LTC/USDT       px 40.22        1.27% above sup | RSI47 ADX16 slope+2.12%
