@@ -1,12 +1,18 @@
-BROAD SWEEP 2026-12-17 10:53 UTC | source kucoin | last closed 1h bar 2026-12-17 09:00:00+00:00
-scanned 76 pairs (0 fetch errors) | fired 0 | near-trigger 6
+BROAD SWEEP 2026-12-18 10:27 UTC | source kucoin | last closed 1h bar 2026-12-18 09:00:00+00:00
+scanned 74 pairs (0 fetch errors) | fired 1 | near-trigger 11
 
-FIRED SIGNALS: none
+FIRED SIGNALS:
+  FIRED LONG  TAO/USDT       @ 158.38 score 3.39  <-- NOT in live_scan
 
 NEAR-TRIGGER WATCHLIST (sorted by distance to level; <-- = candidate to add):
-  LONG  TRX/USDT       px 0.279        0.14% above sup | RSI44 ADX18 slope+0.86%
-  SHORT AAPLX/USDT     px 329.92       0.28% under res | RSI53 ADX17 slope-1.58%   <-- NOT in live_scan
-  SHORT NEAR/USDT      px 2.3081       0.52% under res | RSI60 ADX21 slope-5.27%
-  SHORT BTC/USDT       px 44964.9      0.84% under res | RSI57 ADX26 slope-2.81%
-  SHORT BNB/USDT       px 432.133      1.11% under res | RSI53 ADX22 slope-2.01%
-  LONG  LTC/USDT       px 40.22        1.27% above sup | RSI47 ADX16 slope+2.12%
+  LONG  DOT/USDT       px 0.567        0.09% above sup | RSI46 ADX25 slope+0.79%
+  LONG  PEPE/USDT      px 3.732e-06    0.16% above sup | RSI45 ADX21 slope+2.15%   <-- NOT in live_scan
+  SHORT AAPLX/USDT     px 331.95       0.16% under res | RSI55 ADX20 slope-1.33%   <-- NOT in live_scan
+  LONG  XDC/USDT       px 0.02495      0.36% above sup | RSI48 ADX27 slope+0.72%   <-- NOT in live_scan
+  SHORT KONET/USDT     px 0.00538      0.37% under res | RSI50 ADX34 slope-2.97%   <-- NOT in live_scan
+  LONG  AVAX/USDT      px 5.88         0.39% above sup | RSI46 ADX31 slope+0.87%
+  LONG  AAVE/USDT      px 91.788       0.50% above sup | RSI49 ADX26 slope+0.84%   <-- NOT in live_scan
+  LONG  LTC/USDT       px 40.46        0.69% above sup | RSI44 ADX23 slope+1.99%
+  LONG  ENA/USDT       px 0.114        0.70% above sup | RSI49 ADX34 slope+4.45%   <-- NOT in live_scan
+  LONG  ARB/USDT       px 0.1042       0.96% above sup | RSI48 ADX22 slope+0.81%   <-- NOT in live_scan
+  LONG  NOT/USDT       px 0.000282     1.17% above sup | RSI41 ADX18 slope+11.34%   <-- NOT in live_scan
