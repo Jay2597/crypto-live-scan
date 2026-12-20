@@ -1,7 +1,20 @@
-BROAD SWEEP 2026-12-19 09:57 UTC | source kucoin | last closed 1h bar 2026-12-19 08:00:00+00:00
-scanned 63 pairs (0 fetch errors) | fired 0 | near-trigger 0
+BROAD SWEEP 2026-12-20 10:01 UTC | source kucoin | last closed 1h bar 2026-12-20 09:00:00+00:00
+scanned 51 pairs (0 fetch errors) | fired 0 | near-trigger 14
 
 FIRED SIGNALS: none
 
 NEAR-TRIGGER WATCHLIST (sorted by distance to level; <-- = candidate to add):
-  (empty)
+  LONG  METAX/USDT     px 693.46       0.00% above sup | RSI46 ADX39 slope+2.12%   <-- NOT in live_scan
+  LONG  TAO/USDT       px 174.64       0.27% above sup | RSI48 ADX22 slope+5.03%   <-- NOT in live_scan
+  LONG  TRX/USDT       px 0.2823       0.32% above sup | RSI46 ADX17 slope+0.77%
+  LONG  SUI/USDT       px 0.595        0.64% above sup | RSI43 ADX25 slope+2.24%
+  LONG  DASH/USDT      px 29.03        0.86% above sup | RSI48 ADX22 slope+1.26%   <-- NOT in live_scan
+  LONG  SEI/USDT       px 0.03096      0.87% above sup | RSI45 ADX16 slope+1.42%   <-- NOT in live_scan
+  LONG  XRP/USDT       px 0.78331      0.91% above sup | RSI45 ADX24 slope+0.70%
+  LONG  WIF/USDT       px 0.1172       0.94% above sup | RSI43 ADX16 slope+2.18%   <-- NOT in live_scan
+  LONG  HYPE/USDT      px 66.034       1.11% above sup | RSI49 ADX16 slope+2.16%   <-- NOT in live_scan
+  SHORT KONET/USDT     px 0.00541      1.11% under res | RSI60 ADX20 slope-3.10%   <-- NOT in live_scan
+  LONG  SOL/USDT       px 59.66        1.22% above sup | RSI52 ADX23 slope+1.13%
+  LONG  PEPE/USDT      px 4.089e-06    1.37% above sup | RSI49 ADX17 slope+4.71%   <-- NOT in live_scan
+  LONG  LINK/USDT      px 7.8855       1.41% above sup | RSI51 ADX18 slope+3.09%
+  LONG  LTC/USDT       px 42.25        1.49% above sup | RSI41 ADX30 slope+2.88%
