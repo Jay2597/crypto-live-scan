@@ -1,14 +1,7 @@
-BROAD SWEEP 2026-12-22 11:21 UTC | source kucoin | last closed 1h bar 2026-12-22 10:00:00+00:00
-scanned 55 pairs (0 fetch errors) | fired 0 | near-trigger 8
+BROAD SWEEP 2026-12-23 11:21 UTC | source kucoin | last closed 1h bar 2026-12-23 10:00:00+00:00
+scanned 58 pairs (0 fetch errors) | fired 0 | near-trigger 1
 
 FIRED SIGNALS: none
 
 NEAR-TRIGGER WATCHLIST (sorted by distance to level; <-- = candidate to add):
-  SHORT SHIB/USDT      px 3.141e-06    0.16% under res | RSI54 ADX20 slope-1.00%   <-- NOT in live_scan
-  SHORT TEA/USDT       px 2.517e-05    0.20% under res | RSI54 ADX61 slope-0.66%   <-- NOT in live_scan
-  SHORT XLM/USDT       px 0.1117       0.63% under res | RSI48 ADX31 slope-1.94%   <-- NOT in live_scan
-  SHORT BTC/USDT       px 45525.8      0.78% under res | RSI54 ADX26 slope-0.67%
-  SHORT ONDO/USDT      px 0.15734      1.20% under res | RSI44 ADX47 slope-7.56%   <-- NOT in live_scan
-  SHORT KCS/USDT       px 2.522        1.23% under res | RSI51 ADX40 slope-8.65%   <-- NOT in live_scan
-  SHORT XRP/USDT       px 0.75142      1.29% under res | RSI46 ADX32 slope-0.63%
-  SHORT WIF/USDT       px 0.1071       1.40% under res | RSI46 ADX47 slope-1.28%   <-- NOT in live_scan
+  SHORT TEA/USDT       px 2.5e-05      1.40% under res | RSI45 ADX27 slope-0.60%   <-- NOT in live_scan
