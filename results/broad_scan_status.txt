@@ -1,11 +1,12 @@
-BROAD SWEEP 2026-12-24 11:21 UTC | source kucoin | last closed 1h bar 2026-12-24 10:00:00+00:00
-scanned 58 pairs (0 fetch errors) | fired 0 | near-trigger 5
+BROAD SWEEP 2026-12-25 11:27 UTC | source kucoin | last closed 1h bar 2026-12-25 10:00:00+00:00
+scanned 51 pairs (0 fetch errors) | fired 1 | near-trigger 5
 
-FIRED SIGNALS: none
+FIRED SIGNALS:
+  FIRED SHORT YOM/USDT       @ 0.006619 score 2.83  <-- NOT in live_scan
 
 NEAR-TRIGGER WATCHLIST (sorted by distance to level; <-- = candidate to add):
-  SHORT YOM/USDT       px 0.006636     0.05% under res | RSI54 ADX29 slope-2.42%   <-- NOT in live_scan
-  SHORT TEA/USDT       px 2.502e-05    0.16% under res | RSI54 ADX19 slope-0.62%   <-- NOT in live_scan
-  SHORT KONET/USDT     px 0.00487      0.82% under res | RSI48 ADX22 slope-4.73%   <-- NOT in live_scan
-  SHORT XPR/USDT       px 0.0013146    1.19% under res | RSI57 ADX57 slope-0.68%   <-- NOT in live_scan
-  SHORT NIGHT/USDT     px 0.03758      1.46% under res | RSI55 ADX17 slope-1.02%   <-- NOT in live_scan
+  LONG  TRX/USDT       px 0.286        0.42% above sup | RSI52 ADX25 slope+0.81%
+  SHORT NEAR/USDT      px 2.2766       0.83% under res | RSI59 ADX17 slope-1.45%
+  SHORT XPR/USDT       px 0.0013135    1.19% under res | RSI59 ADX63 slope-0.59%   <-- NOT in live_scan
+  SHORT PWT/USDT       px 0.0156       1.28% under res | RSI44 ADX24 slope-22.76%   <-- NOT in live_scan
+  SHORT ELSA/USDT      px 0.08962      1.41% under res | RSI60 ADX20 slope-4.87%   <-- NOT in live_scan
