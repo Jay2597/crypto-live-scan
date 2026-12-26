@@ -1,12 +1,15 @@
-BROAD SWEEP 2026-12-25 11:27 UTC | source kucoin | last closed 1h bar 2026-12-25 10:00:00+00:00
-scanned 51 pairs (0 fetch errors) | fired 1 | near-trigger 5
+BROAD SWEEP 2026-12-26 10:54 UTC | source kucoin | last closed 1h bar 2026-12-26 09:00:00+00:00
+scanned 46 pairs (0 fetch errors) | fired 0 | near-trigger 9
 
-FIRED SIGNALS:
-  FIRED SHORT YOM/USDT       @ 0.006619 score 2.83  <-- NOT in live_scan
+FIRED SIGNALS: none
 
 NEAR-TRIGGER WATCHLIST (sorted by distance to level; <-- = candidate to add):
-  LONG  TRX/USDT       px 0.286        0.42% above sup | RSI52 ADX25 slope+0.81%
-  SHORT NEAR/USDT      px 2.2766       0.83% under res | RSI59 ADX17 slope-1.45%
-  SHORT XPR/USDT       px 0.0013135    1.19% under res | RSI59 ADX63 slope-0.59%   <-- NOT in live_scan
-  SHORT PWT/USDT       px 0.0156       1.28% under res | RSI44 ADX24 slope-22.76%   <-- NOT in live_scan
-  SHORT ELSA/USDT      px 0.08962      1.41% under res | RSI60 ADX20 slope-4.87%   <-- NOT in live_scan
+  LONG  TRX/USDT       px 0.2863       0.24% above sup | RSI51 ADX16 slope+0.80%
+  LONG  BTC/USDT       px 48824.6      0.29% above sup | RSI40 ADX21 slope+2.56%
+  LONG  ETH/USDT       px 1558.55      0.40% above sup | RSI42 ADX15 slope+2.02%
+  SHORT PWT/USDT       px 0.0158       0.63% under res | RSI58 ADX29 slope-20.32%   <-- NOT in live_scan
+  LONG  HYPE/USDT      px 69.056       0.72% above sup | RSI45 ADX16 slope+2.41%   <-- NOT in live_scan
+  LONG  BNB/USDT       px 462.013      0.81% above sup | RSI45 ADX17 slope+1.55%
+  LONG  HOME/USDT      px 0.008318     1.01% above sup | RSI45 ADX20 slope+24.22%   <-- NOT in live_scan
+  LONG  LTC/USDT       px 41.8         1.15% above sup | RSI47 ADX19 slope+0.57%
+  LONG  UNI/USDT       px 4.3986       1.19% above sup | RSI41 ADX18 slope+2.09%
